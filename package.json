@@ -79,7 +79,7 @@
     "ndarray-pixels": "5.2.0",
     "once": "1.4.0",
     "plugin-error": "2.0.1",
-    "postcss": "8.5.33",
+    "postcss": "8.5.34",
     "postcss-import": "17.0.1",
     "postcss-preset-env": "11.6.3",
     "pretty-bytes": "7.2.0",
