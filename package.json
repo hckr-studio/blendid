@@ -51,7 +51,7 @@
     "test": "INIT_CWD=. node --test ./gulpfile.js/**/*.test.mjs"
   },
   "dependencies": {
-    "@11ty/nunjucks": "4.0.0-alpha.4",
+    "@11ty/nunjucks": "4.0.0-alpha.5",
     "@csstools/postcss-gamut-mapping": "3.0.17",
     "@gryphoon/texy": "4.0.2",
     "@lokesh.dhakar/quantize": "1.4.0",

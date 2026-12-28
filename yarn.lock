@@ -5,10 +5,10 @@ __metadata:
   version: 10
   cacheKey: 10
 
-"@11ty/nunjucks@npm:4.0.0-alpha.4":
-  version: 4.0.0-alpha.4
-  resolution: "@11ty/nunjucks@npm:4.0.0-alpha.4"
-  checksum: 10/ebda9447f7745605652abe7450361c31adf5842dd631ce5e7be5a45353de027afd206c39f4f990b1c0a5240c41107c1e94a7c94163367e2fb5edc5744c531d95
+"@11ty/nunjucks@npm:4.0.0-alpha.5":
+  version: 4.0.0-alpha.5
+  resolution: "@11ty/nunjucks@npm:4.0.0-alpha.5"
+  checksum: 10/b336706ccd251c1701939153a7dbed17d684381313d06f09ced9e8f8aafc76b7de29b7c2579a069bc841317aaab22de2f067c9ac75cf866b0812ef0ca32129bf
   languageName: node
   linkType: hard
 
@@ -1073,7 +1073,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@hckr_/blendid@workspace:."
   dependencies:
-    "@11ty/nunjucks": "npm:4.0.0-alpha.4"
+    "@11ty/nunjucks": "npm:4.0.0-alpha.5"
     "@biomejs/biome": "npm:2.6.9"
     "@csstools/postcss-gamut-mapping": "npm:3.0.17"
     "@gryphoon/texy": "npm:4.0.2"
