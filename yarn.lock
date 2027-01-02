@@ -1044,12 +1044,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@gryphoon/texy@npm:4.0.2":
-  version: 4.0.2
-  resolution: "@gryphoon/texy@npm:4.0.2"
+"@gryphoon/texy@npm:4.0.3":
+  version: 4.0.3
+  resolution: "@gryphoon/texy@npm:4.0.3"
   dependencies:
     linkedom: "npm:0.18.15"
-  checksum: 10/6405e7dc5c77c2724c2b5833d9eeba1e71589a65229511b2dfa0841b0521ffdfbf0ba5a70cdede80bc1561c9c1030d71b618e4c58a6cd0f7b9375d252dafacf0
+  checksum: 10/34b06afe74b54dcc0aa7fabc3f57849616d4679727bcaf0238c8c128b4180eb9533ce197c9ff65af7b71a60a97d836a128d8915759112c27988ce676604041a4
   languageName: node
   linkType: hard
 
@@ -1076,7 +1076,7 @@ __metadata:
     "@11ty/nunjucks": "npm:4.0.0-alpha.5"
     "@biomejs/biome": "npm:2.6.12"
     "@csstools/postcss-gamut-mapping": "npm:3.0.17"
-    "@gryphoon/texy": "npm:4.0.2"
+    "@gryphoon/texy": "npm:4.0.3"
     "@lokesh.dhakar/quantize": "npm:1.4.0"
     "@types/gulp": "npm:4.0.18"
     "@vitejs/plugin-basic-ssl": "npm:2.3.0"
